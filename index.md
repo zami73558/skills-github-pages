@@ -1,5 +1,5 @@
 ---
-title: Welcome to my blog!
+Git Hub Pages!
 ---
 # Learning New Things
 ## Git Hub Pages
